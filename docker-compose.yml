@@ -1,0 +1,19 @@
+
+
+services:
+  mysql:
+    image: mysql:8.0
+    environment:
+      MYSQL_DATABASE: "2025_mysql_ksju"
+      MYSQL_USER: "2025_mysql_usr"
+      MYSQL_PASSWORD: "zFD4Pzqh4osLjDFs"
+      MYSQL_ROOT_PASSWORD: "zFD4Pzqh4osLjDFs"
+    ports:
+      - "3306:3306"
+    volumes:
+      - mysql_data:/var/lib/mysql
+    command: 
+      - --default-authentication-plugin=mysql_native_password
+
+volumes:
+  mysql_data:

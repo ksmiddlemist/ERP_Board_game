@@ -1,0 +1,22 @@
+# Color scheme
+BEIGE_LIGHT = "#F5E6D3"
+BEIGE_MEDIUM = "#E8D7C3"
+BEIGE_DARK = "#D4C4B0"
+BEIGE_DARKER = "#E5D7C6"  # Even darker beige for input fields
+CARD_BG = "#FFFBF5"  # Much lighter than BEIGE_LIGHT for cards (almost white with beige tint)
+PRIMARY_COLOR = "#8B4513"  # Red-brown (saddle brown)
+PRIMARY_HOVER = "#A0522D"  # Sienna
+PRIMARY_PRESSED = "#704214"
+TEXT_COLOR = "#2C1810"
+TEXT_SECONDARY = "#5D4E37"
+BORDER_COLOR = "#C4B5A0"
+
+# Sidebar
+SIDEBAR_WIDTH = 200
+SIDEBAR_BG = BEIGE_MEDIUM
+SIDEBAR_ITEM_HEIGHT = 50
+
+# Window
+WINDOW_MIN_WIDTH = 1024
+WINDOW_MIN_HEIGHT = 768
+
